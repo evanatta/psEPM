@@ -58,6 +58,9 @@
         'Get-EPMAgentPackage',
         'Get-EPMEndpointPackage',
         'Get-EPMPackageConfiguration',
+        'Get-EPMReportExecution',
+        'Get-EPMReportUrl',
+        'Remove-EPMVideo',
         'Get-EPMPackageUrl'
     )
     FormatsToProcess     = @('psEPM.Format.ps1xml')

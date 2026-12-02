@@ -154,9 +154,12 @@ New-EPMSession -Token $token -BaseURI 'https://api-na.epm.cyberark.cloud'
 | Get-EPMSignInAuditAggregation | Searches aggregated sign-in audit events, with a login result filter |
 | Get-EPMAdminAudit | Gets the set admin audit for a date window |
 | Get-EPMVideo | Searches recorded session videos |
+| Remove-EPMVideo | Deletes recorded session videos by ID |
 | Get-EPMApplicationCatalog | Searches the application catalog (aggregated files) |
 | Get-EPMFileInstance | Searches raw file details (file instances on endpoints) |
 | New-EPMReport | Generates an existing report definition (undocumented route) |
+| Get-EPMReportExecution | Searches generated reports by type, group, recurrence, or date |
+| Get-EPMReportUrl | Gets the download URL of a generated report and can save the file |
 | Get-EPMAgentPackage | Lists agent packages available to a set |
 | Get-EPMEndpointPackage | Lists agent packages available for endpoints in a set |
 | Get-EPMPackageConfiguration | Gets the installation configuration and key for a package |
