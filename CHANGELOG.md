@@ -4,6 +4,12 @@ All notable changes to psEPM are listed here. The format follows [Keep a Changel
 
 ## Unreleased
 
+### Added
+
+- `Get-EPMReportExecution` searches generated reports.
+- `Get-EPMReportUrl` gets the download URL of a generated report and can save the file.
+- `Remove-EPMVideo` deletes audit videos by ID. It confirms first, and it accepts videos from `Get-EPMVideo` on the pipeline.
+
 ## 0.1.1 - 2026-11-16
 
 Every command and route was retested against a tenant after the November 2026 API reference corrections.

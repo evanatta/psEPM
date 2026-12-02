@@ -80,7 +80,7 @@ All paths are under `<BaseURI>/API` on a regional API host such as `https://api-
 | Get-EPMSignInAuditAggregation | `POST /Sets/{SetId}/signinaudits/aggregations/search` | `-LoginResult`. Never sends an empty filter | Done |
 | Get-EPMAdminAudit | `GET /Sets/{SetId}/AdminAudit` | deprecated in the reference; `DateFrom`/`DateTo` (case sensitive, optional), offset paging, `limit` max 500 | Done |
 | Get-EPMVideo | `POST /Sets/{SetId}/Videos/Search` | `GET` returns 405; the reference shows `POST` since November 2026; cursor paging | Done |
-| Remove-EPMVideo | `DELETE /Sets/{SetId}/Videos` | `filter` `videoId IN ...`; an unknown ID returns 404 and an empty filter 400 `EPM090006E`, but no set had a video to delete, so a delete is not confirmed | Planned |
+| Remove-EPMVideo | `DELETE /Sets/{SetId}/Videos` | `filter` `videoId IN ...`; ShouldProcess High; an unknown ID returns 404 and an empty filter 400 `EPM090006E`, but no set had a video to delete, so a delete is not confirmed | Done |
 
 ## Application catalog
 
@@ -103,6 +103,8 @@ All paths are under `<BaseURI>/API` on a regional API host such as `https://api-
 | Command | API | Status |
 | --- | --- | --- |
 | New-EPMReport | `POST /Sets/{SetId}/Reports` *undocumented*; GET 405 and OPTIONS checked; generate not run, no known definition ID | Done |
+| Get-EPMReportExecution | `POST /Sets/{SetId}/Reports/Executions/search` | plain-text `filter`; the last 24 hours with no criteria; a range older than 30 days returns 400; no set held a generated report, so no rows have been seen | Done |
+| Get-EPMReportUrl | `GET /Sets/{SetId}/Reports/Executions/{ExecutionId}/url` | URL returned as text and valid for 10 minutes; `-OutFile` saves the file; only the error paths were run, because no execution existed | Done |
 
 ## Module work
 
